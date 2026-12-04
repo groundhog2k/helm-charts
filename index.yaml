@@ -1700,6 +1700,27 @@ entries:
     version: 0.1.0
   ghost:
   - apiVersion: v2
+    appVersion: 6.81.0
+    created: "2026-12-04T11:09:57.253317275Z"
+    dependencies:
+    - condition: mariadb.enabled
+      name: mariadb
+      repository: https://groundhog2k.github.io/helm-charts
+      version: 0.2.28
+    - condition: mysql.enabled
+      name: mysql
+      repository: https://groundhog2k.github.io/helm-charts
+      version: 0.2.0
+    description: A Helm chart for Ghost on Kubernetes
+    digest: d8b6153a36a4df50b53ea79f10a78154f47708a28956245ae33db4d080ef48ae
+    maintainers:
+    - name: groundhog2k
+    name: ghost
+    type: application
+    urls:
+    - https://github.com/groundhog2k/helm-charts/releases/download/ghost-0.212.24/ghost-0.212.24.tgz
+    version: 0.212.24
+  - apiVersion: v2
     appVersion: 6.79.0
     created: "2026-12-02T19:15:32.085386526Z"
     dependencies:
@@ -39591,4 +39612,4 @@ entries:
     urls:
     - https://github.com/groundhog2k/helm-charts/releases/download/wordpress-0.1.0/wordpress-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-04T10:55:39.334416805Z"
+generated: "2026-12-04T11:09:57.261304726Z"
