@@ -124,4 +124,5 @@
 | 0.13.12 | 7.2.0 | Upgraded graylog to 7.2.0 |
 | 0.13.13 | 7.2.1 | Upgraded graylog to 7.2.1 |
 | 0.13.14 | 7.2.2 | Upgraded graylog to 7.2.2 |
+| 0.13.15 | 7.2.3 | Upgraded graylog to 7.2.3 |
 | | | |
