@@ -1,6 +1,6 @@
 # Ghost
 
-![Version: 0.212.24](https://img.shields.io/badge/Version-0.212.24-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 6.81.0](https://img.shields.io/badge/AppVersion-6.81.0-informational?style=flat-square)
+![Version: 0.212.25](https://img.shields.io/badge/Version-0.212.25-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 6.81.2](https://img.shields.io/badge/AppVersion-6.81.2-informational?style=flat-square)
 
 ## Changelog
 
