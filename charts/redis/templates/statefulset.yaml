@@ -75,6 +75,9 @@ spec:
         {{- toYaml . | nindent 8 }}
       {{- end }}
       serviceAccountName: {{ include "redis.serviceAccountName" . }}
+      {{- if ne .Values.serviceAccount.automountServiceAccountToken nil }}
+      automountServiceAccountToken: {{ .Values.serviceAccount.automountServiceAccountToken | toJson }}
+      {{- end }}
       {{- with .Values.podSecurityContext }}
       securityContext:
         {{- toYaml . | nindent 8 }}
