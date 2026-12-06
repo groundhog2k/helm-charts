@@ -78,6 +78,7 @@ helm uninstall my-release
 | podSecurityContext | object | `see values.yaml` | Pod security context |
 | securityContext | object | `see values.yaml` | Container security context |
 | env | list | `[]` | Additional container environmment variables |
+| serviceAccount.automountServiceAccountToken | bool | unset | Controls automatic token mounting in MariaDB Pods. Leave unset to inherit the ServiceAccount setting. Applies whether the chart creates the ServiceAccount or uses an existing one. |
 | serviceAccount.annotations | object | `{}` | Additional service account annotations |
 | serviceAccount.create | bool | `false` | Enable service account creation |
 | serviceAccount.name | string | `""` | Name of the service account |
