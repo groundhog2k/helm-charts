@@ -23,6 +23,8 @@ customAnnotations: {}
 serviceAccount:
   # Specifies whether a service account should be created
   create: false
+  # Set to false to disable automatic token mounting. Leave unset to inherit the ServiceAccount setting.
+  automountServiceAccountToken:
   # Annotations to add to the service account
   annotations: {}
   # The name of the service account to use.
