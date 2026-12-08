@@ -128,4 +128,5 @@
 | 2.5.0 | 8.10.3 | Added lifecycle, sentinelLifecycle and terminationGracePeriodSeconds |
 | 2.5.1 | 8.10.3 | Documented the Sentinel quorum and failure domain requirement and added a topology spread example - thx @patsevanton |
 | 2.5.2 | 8.12.0 | Upgraded redis to 8.12.0 |
+| 2.5.3 | 8.12.1 | Upgraded redis to 8.12.1 |
 | | | |
