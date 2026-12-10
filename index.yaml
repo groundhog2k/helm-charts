@@ -37238,6 +37238,23 @@ entries:
     version: 0.1.0
   valkey:
   - apiVersion: v2
+    appVersion: 9.2.2
+    created: "2026-12-10T17:35:31.549595817Z"
+    description: A Helm chart for Valkey on Kubernetes
+    digest: 872af207a6b01c84db280482e05c9fb124a5afa00069be71ef1493d6afe33a0d
+    icon: https://valkey.io/img/Valkey-logo.svg
+    keywords:
+    - cache
+    - valkey
+    maintainers:
+    - name: groundhog2k
+      url: https://github.com/groundhog2k/helm-charts
+    name: valkey
+    type: application
+    urls:
+    - https://github.com/groundhog2k/helm-charts/releases/download/valkey-2.4.4/valkey-2.4.4.tgz
+    version: 2.4.4
+  - apiVersion: v2
     appVersion: 9.2.1
     created: "2026-12-02T19:19:03.051993072Z"
     description: A Helm chart for Valkey on Kubernetes
@@ -39726,4 +39743,4 @@ entries:
     urls:
     - https://github.com/groundhog2k/helm-charts/releases/download/wordpress-0.1.0/wordpress-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-10T17:32:51.610879781Z"
+generated: "2026-12-10T17:35:31.552843704Z"
