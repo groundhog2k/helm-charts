@@ -67,4 +67,5 @@
 | 0.16.7 | 7.1.3 | Upgraded wordpress to 7.1.3 |
 | 0.16.8 | 7.1.4 | Upgraded wordpress to 7.1.4 |
 | 0.16.9 | 7.1.5 | Upgraded wordpress to 7.1.5 |
+| 0.16.10 | 7.2.0 | Upgraded wordpress to 7.2.0 |
 | | | |
