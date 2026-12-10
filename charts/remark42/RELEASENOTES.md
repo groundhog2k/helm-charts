@@ -45,3 +45,4 @@
 | 0.11.4 | v1.17.0 | Upgraded remark42 to v1.17.0 |
 | 0.11.5 | v1.17.1 | Upgraded remark42 to v1.17.1 |
 | 0.11.6 | v1.18.0 | Upgraded remark42 to v1.18.0 |
+| 0.11.7 | v1.19.0 | Upgraded remark42 to v1.19.0 |

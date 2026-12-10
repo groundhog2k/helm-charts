@@ -7,9 +7,9 @@ type: application
 maintainers:
   - name: groundhog2k
 
-version: "0.11.6"
+version: "0.11.7"
 
-appVersion: "v1.18.0"
+appVersion: "v1.19.0"
 
 dependencies:
   - name: redis
