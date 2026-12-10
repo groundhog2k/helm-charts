@@ -7,8 +7,8 @@ type: application
 maintainers:
   - name: groundhog2k
 
-version: "0.212.25"
-appVersion: "6.81.2"
+version: "0.212.26"
+appVersion: "6.82.0"
 
 dependencies:
   - name: mariadb
