@@ -37932,6 +37932,27 @@ entries:
     version: 1.0.0
   wordpress:
   - apiVersion: v2
+    appVersion: 7.2.0-apache
+    created: "2026-12-10T17:29:28.942183933Z"
+    dependencies:
+    - condition: mariadb.enabled
+      name: mariadb
+      repository: https://groundhog2k.github.io/helm-charts
+      version: 0.3.14
+    description: A Helm chart for Wordpress on Kubernetes
+    digest: f023fd3e6f8a98adfca5e2dca2d7fef5916f98a5e9892f05ac3d62512e790f72
+    icon: https://s.w.org/style/images/about/WordPress-logotype-wmark.png
+    keywords:
+    - wordpress
+    - cms
+    maintainers:
+    - name: groundhog2k
+    name: wordpress
+    type: application
+    urls:
+    - https://github.com/groundhog2k/helm-charts/releases/download/wordpress-0.16.10/wordpress-0.16.10.tgz
+    version: 0.16.10
+  - apiVersion: v2
     appVersion: 7.1.5-apache
     created: "2026-11-20T11:24:51.912494342Z"
     dependencies:
@@ -39667,4 +39688,4 @@ entries:
     urls:
     - https://github.com/groundhog2k/helm-charts/releases/download/wordpress-0.1.0/wordpress-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-09T08:01:26.056964271Z"
+generated: "2026-12-10T17:29:28.943897532Z"
