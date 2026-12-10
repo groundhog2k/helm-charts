@@ -21847,6 +21847,18 @@ entries:
     version: 2.11.4
   mongodb:
   - apiVersion: v2
+    appVersion: 8.3.18
+    created: "2026-12-10T17:37:26.650583082Z"
+    description: A Helm chart to deploy MongoDB
+    digest: 7a94cdbe5c89b34291580d38f398f158e890c6c4aa902d090ce2f550a11f7889
+    maintainers:
+    - name: groundhog2k
+    name: mongodb
+    type: application
+    urls:
+    - https://github.com/groundhog2k/helm-charts/releases/download/mongodb-0.8.6/mongodb-0.8.6.tgz
+    version: 0.8.6
+  - apiVersion: v2
     appVersion: 8.3.17
     created: "2026-11-13T15:44:32.411010352Z"
     description: A Helm chart to deploy MongoDB
@@ -39743,4 +39755,4 @@ entries:
     urls:
     - https://github.com/groundhog2k/helm-charts/releases/download/wordpress-0.1.0/wordpress-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-10T17:35:31.552843704Z"
+generated: "2026-12-10T17:37:26.652182203Z"
