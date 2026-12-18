@@ -143,6 +143,7 @@ helm uninstall my-release
 | env | list | `[]` | Additional container environmment variables (Redis server, Sentinel and Init container) |
 | args | list | `[]` | Additional container command arguments (Redis server) |
 | sentinelArgs | list | `[]` | Arguments for the container entrypoint process (Sentinel) |
+| serviceAccount.automountServiceAccountToken | bool | unset | Controls automatic token mounting in Redis Pods. Leave unset to inherit the ServiceAccount setting. Applies whether the chart creates the ServiceAccount or uses an existing one. |
 | serviceAccount.annotations | object | `{}` | Additional service account annotations |
 | serviceAccount.create | bool | `false` | Enable service account creation |
 | serviceAccount.name | string | `""` | Name of the service account |
