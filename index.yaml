@@ -34042,6 +34042,23 @@ entries:
   redis:
   - apiVersion: v2
     appVersion: 8.12.2
+    created: "2026-12-18T11:59:13.573455401Z"
+    description: A Helm chart for Redis on Kubernetes
+    digest: a6bbdf527b17df885899561220336bc85c665e150164ae62f857ce56892e80a8
+    icon: https://media.ffycdn.net/us/redis/MEd9BDjcDNaT8FJ6zqsp.svg
+    keywords:
+    - cache
+    - redis
+    maintainers:
+    - name: groundhog2k
+      url: https://github.com/groundhog2k/helm-charts
+    name: redis
+    type: application
+    urls:
+    - https://github.com/groundhog2k/helm-charts/releases/download/redis-2.5.5/redis-2.5.5.tgz
+    version: 2.5.5
+  - apiVersion: v2
+    appVersion: 8.12.2
     created: "2026-12-09T08:01:26.055010817Z"
     description: A Helm chart for Redis on Kubernetes
     digest: 8252b512601c9a2d229022fd9360c8e1fd3b861a31d38ec93cc0995839a0858a
@@ -39801,4 +39818,4 @@ entries:
     urls:
     - https://github.com/groundhog2k/helm-charts/releases/download/wordpress-0.1.0/wordpress-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-17T15:03:01.942725152Z"
+generated: "2026-12-18T11:59:13.577232554Z"
