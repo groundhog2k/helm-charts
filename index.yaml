@@ -19337,6 +19337,23 @@ entries:
     version: "4.44"
   - apiVersion: v2
     appVersion: 12.3.4
+    created: "2026-12-18T12:02:15.484881304Z"
+    description: A Helm chart for MariaDB on Kubernetes
+    digest: db66e758aefe0700f378ddc9919666f67c08c95cd449057b2313a8581354e394
+    icon: https://mariadb.com/wp-content/uploads/2019/11/mariadb-logo_black-transparent-600x150.png
+    keywords:
+    - database
+    - mariadb
+    maintainers:
+    - name: groundhog2k
+      url: https://github.com/groundhog2k/helm-charts
+    name: mariadb
+    type: application
+    urls:
+    - https://github.com/groundhog2k/helm-charts/releases/download/mariadb-4.5.6/mariadb-4.5.6.tgz
+    version: 4.5.6
+  - apiVersion: v2
+    appVersion: 12.3.4
     created: "2026-12-02T19:20:27.849351929Z"
     description: A Helm chart for MariaDB on Kubernetes
     digest: 171945af90cdf50ac6cd476a348b813d068eb5902525f94ca8171ff55fff6cf1
@@ -39818,4 +39835,4 @@ entries:
     urls:
     - https://github.com/groundhog2k/helm-charts/releases/download/wordpress-0.1.0/wordpress-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-18T11:59:13.577232554Z"
+generated: "2026-12-18T12:02:15.486815849Z"
