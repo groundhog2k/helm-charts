@@ -1,6 +1,6 @@
 # Redis
 
-![Version: 2.5.4](https://img.shields.io/badge/Version-2.5.4-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 8.12.2](https://img.shields.io/badge/AppVersion-8.12.2-informational?style=flat-square)
+![Version: 2.5.6](https://img.shields.io/badge/Version-2.5.6-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 8.12.2](https://img.shields.io/badge/AppVersion-8.12.2-informational?style=flat-square)
 
 ## Changelog
 
@@ -159,13 +159,15 @@ helm uninstall my-release
 
 ## Metrics support parameters
 
+To scrape Redis pods directly, set `metrics.enabled` and `metrics.podMonitor.enabled` to `true`. A Prometheus Operator-compatible PodMonitor CRD is required. The PodMonitor does not require the metrics Service; disable `metrics.service.enabled` and `metrics.serviceMonitor.enabled` if they are not needed. Enabling both monitors can cause duplicate scraping.
+
 | Key | Type | Default | Description |
 | --- | --- | --- | --- |
 | metrics.enabled | bool | `false` | Enable metrics support |
 | metrics.exporter.image.pullPolicy | string | `"IfNotPresent"` | Image pull policy |
 | metrics.exporter.image.registry | string | `"docker.io"` | Image registry |
 | metrics.exporter.image.repository | string | `"oliver006/redis_exporter"` | Image name |
-| metrics.exporter.image.tag | string | `"v1.84.0"` | Image tag |
+| metrics.exporter.image.tag | string | `"v1.100.0"` | Image tag |
 | metrics.exporter.resources | object | `{}` | Resource limits and requests |
 | metrics.exporter.livenessProbe | object | `see values.yaml` | Liveness probe configuration |
 | metrics.exporter.startupProbe | object | `see values.yaml` | Startup probe configuration |
@@ -198,6 +200,18 @@ helm uninstall my-release
 | metrics.serviceMonitor.scrapeTimeout | Duration | `nil` | Scrape timeout value |
 | metrics.serviceMonitor.extraEndpointParameters | object | `nil` | Extra parameters rendered to the [service monitor endpoint](https://github.com/prometheus-operator/prometheus-operator/blob/main/Documentation/api.md#endpoint) |
 | metrics.serviceMonitor.extraParameters | object | `nil` | Extra parameters rendered to the [service monitor object](https://github.com/prometheus-operator/prometheus-operator/blob/main/Documentation/api.md#servicemonitorspec) |
+| metrics.podMonitor.enabled | bool | `false` | Enable the pod monitor when metrics are enabled |
+| metrics.podMonitor.additionalLabels | object | `{}` | Additional labels for the pod monitor |
+| metrics.podMonitor.annotations | object | `{}` | Annotations for the pod monitor |
+| metrics.podMonitor.interval | Duration | `nil` | Scrape interval |
+| metrics.podMonitor.scrapeTimeout | Duration | `nil` | Scrape timeout |
+| metrics.podMonitor.relabelings | list | `[]` | Target relabeling rules |
+| metrics.podMonitor.metricRelabelings | list | `[]` | Metric relabeling rules |
+| metrics.podMonitor.honorLabels | bool | `nil` | Whether to honor labels from scraped metrics |
+| metrics.podMonitor.path | string | `"/metrics"` | Metrics endpoint path |
+| metrics.podMonitor.scheme | string | `"http"` | Metrics endpoint scheme |
+| metrics.podMonitor.extraEndpointParameters | object | `{}` | Extra parameters rendered to the [pod monitor endpoint](https://github.com/prometheus-operator/prometheus-operator/blob/main/Documentation/api.md#podmetricsendpoint) |
+| metrics.podMonitor.extraParameters | object | `{}` | Extra parameters rendered to the [pod monitor spec](https://github.com/prometheus-operator/prometheus-operator/blob/main/Documentation/api.md#podmonitorspec) |
 
 ## Service parameters
 
