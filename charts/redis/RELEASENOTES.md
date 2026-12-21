@@ -131,4 +131,5 @@
 | 2.5.3 | 8.12.1 | Upgraded redis to 8.12.1 |
 | 2.5.4 | 8.12.2 | Upgraded redis to 8.12.2 |
 | 2.5.5 | 8.12.2 | Added an option to control ServiceAccount token automounting for Redis Pods |
+| 2.5.6 | 8.12.2 | Added PodMonitor support for Redis metrics |
 | | | |

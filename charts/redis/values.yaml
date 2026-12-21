@@ -61,7 +61,7 @@ securityContext:
     drop:
       - ALL
 
-## Prometheus metrics and service monitor configuration
+## Prometheus metrics and monitor configuration
 metrics:
   ## Enable metrics export
   enabled: false
@@ -72,7 +72,7 @@ metrics:
       registry: "docker.io"
       repository: "oliver006/redis_exporter"
       pullPolicy: IfNotPresent
-      tag: "v1.84.0"
+      tag: "v1.100.0"
     ## Default security options to run Exporter as non-root, read only container without privilege escalation
     securityContext:
       allowPrivilegeEscalation: false
@@ -191,6 +191,33 @@ metrics:
     ## Extra parameters rendered to the service monitor endpoint
     extraEndpointParameters: {}
     ## Extra parameters rendered to the service monitor
+    extraParameters: {}
+    ## Path to metrics
+    path: "/metrics"
+    ## Scheme to use for metrics endpoint
+    scheme: http
+
+  ## Prometheus pod monitor configuration
+  podMonitor:
+    ## Enable pod monitor (also requires metrics.enabled)
+    enabled: false
+    ## Additional labels for the pod monitor object
+    additionalLabels: {}
+    ## Annotations for the pod monitor object
+    annotations: {}
+    ## The scrape interval for prometheus
+    # interval:
+    ## The scrape timeout value
+    # scrapeTimeout:
+    ## Relabeling rules applied to targets
+    relabelings: []
+    ## Relabeling rules applied to scraped metrics
+    metricRelabelings: []
+    ## Whether to honor labels from scraped metrics
+    # honorLabels: false
+    ## Extra parameters rendered to the pod monitor endpoint
+    extraEndpointParameters: {}
+    ## Extra parameters rendered to the pod monitor
     extraParameters: {}
     ## Path to metrics
     path: "/metrics"
