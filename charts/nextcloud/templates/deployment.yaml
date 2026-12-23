@@ -121,6 +121,10 @@ spec:
           env:
             - name: NEXTCLOUD_DATA_DIR
               value: /var/datavolume/data
+            {{- if .Values.settings.update }}
+            - name: NEXTCLOUD_UPDATE
+              value: "1"
+            {{- end }}
             {{- include "nextcloud.environment" . | nindent 12 }}
           {{- with .Values.env }}
             {{- toYaml . | nindent 12 }}
