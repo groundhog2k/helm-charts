@@ -42,7 +42,6 @@ spec:
               mountPath: /data
             - name: scripts
               mountPath: /scripts
-      restartPolicy: OnFailure
       {{- with .Values.nodeSelector }}
       nodeSelector:
         {{- toYaml . | nindent 8 }}
