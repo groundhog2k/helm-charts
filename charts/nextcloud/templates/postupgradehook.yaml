@@ -51,7 +51,6 @@ spec:
               name: tmp
             - mountPath: /var/run
               name: run
-      restartPolicy: OnFailure
       {{- with .Values.nodeSelector }}
       nodeSelector:
         {{- toYaml . | nindent 8 }}

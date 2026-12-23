@@ -37,7 +37,6 @@ spec:
               name: customconfigs
             - mountPath: /scripts
               name: scripts
-      restartPolicy: OnFailure
       {{- with .Values.nodeSelector }}
       nodeSelector:
         {{- toYaml . | nindent 8 }}

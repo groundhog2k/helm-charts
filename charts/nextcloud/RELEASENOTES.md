@@ -122,4 +122,5 @@
 | 0.22.9 | 35.0.2 | Upgraded nextcloud to 35.0.2 |
 | 0.22.10 | 35.0.3 | Upgraded nextcloud to 35.0.3 |
 | 0.22.11 | 35.0.4 | Upgraded nextcloud to 35.0.4 |
+| 0.22.12 | 35.0.4 | Fixed SMTP without user name, removed duplicate restartPolicy from hook jobs |
 | | | |

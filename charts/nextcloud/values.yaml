@@ -447,7 +447,7 @@ settings:
     ## Auth type (default: LOGIN)
     authType: LOGIN
 
-    ## SMTP user name
+    ## SMTP user name (leave empty for a server without login)
     name:
 
     ## SMTP password
