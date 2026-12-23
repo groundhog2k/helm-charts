@@ -298,7 +298,7 @@ The policyTypes will be automatically set
 | settings.smtp.from | string | `nil` | SMTP from address |
 | settings.smtp.host | string | `nil` | SMTP host |
 | settings.smtp.port | int | `465` | SMTP port |
-| settings.smtp.name | string | `nil` | SMTP user name |
+| settings.smtp.name | string | `nil` | SMTP user name (leave empty for a server without login) |
 | settings.smtp.password | string | `nil` | SMTP password |
 | settings.smtp.secure | bool | `true` | Use secure SMTP |
 

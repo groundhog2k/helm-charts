@@ -62,8 +62,8 @@ data:
   {{- end }}
 {{- end }}
 {{- with .Values.settings.smtp }}
-  {{- if .enabled }}
+  {{- if and .enabled .name }}
   SMTP_NAME: {{ .name | b64enc }}
-  SMTP_PASSWORD: {{ .password | b64enc }}
+  SMTP_PASSWORD: {{ required "Values: settings.smtp.password is mandatory if name is specified." .password | b64enc }}
   {{- end }}  
 {{- end }}
