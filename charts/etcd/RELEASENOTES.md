@@ -39,4 +39,5 @@
 | 1.1.14 | v3.7.2 | Upgraded etcd to v3.7.2 |
 | 1.1.15 | v3.7.3 | Upgraded etcd to v3.7.3 |
 | 1.1.16 | v3.7.4 | Upgraded etcd to v3.7.4 |
+| 1.1.17 | v3.7.5 | Upgraded etcd to v3.7.5 |
 | | | |

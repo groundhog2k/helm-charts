@@ -15,7 +15,7 @@ keywords:
   - messaging
   - rabbitmq
 
-version: "2.3.11"
+version: "2.3.12"
 
-appVersion: "4.4.1"
+appVersion: "4.4.2"
 icon: https://www.rabbitmq.com/img/rabbitmq-logo-with-name.svg
