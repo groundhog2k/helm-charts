@@ -390,4 +390,5 @@
 | 0.212.26 | 6.82.0 | Upgraded ghost to 6.82.0 |
 | 0.212.27 | 6.84.1 | Upgraded ghost to 6.84.1 |
 | 0.212.28 | 6.85.0 | Upgraded ghost to 6.85.0 |
+| 0.212.29 | 6.85.2 | Upgraded ghost to 6.85.2 |
 | | | |
