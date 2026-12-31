@@ -303,6 +303,10 @@ affinity: {}
 ## (cluster-specific; see README section "Spreading the pods across failure domains")
 topologySpreadConstraints: {}
 
+## DNS config for the pod
+## (https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/#pod-dns-config)
+dnsConfig: {}
+
 ## Maximum number of revisions maintained in revision history
 revisionHistoryLimit:
 
