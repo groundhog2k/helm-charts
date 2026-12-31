@@ -125,4 +125,5 @@
 | 0.16.8 | 28.4.0 | Upgraded gitea to 28.4.0 |
 | 0.16.9 | 28.4.0 | Fixed double restartPolicy |
 | 0.16.10 | 28.5.0 | Upgraded gitea to 28.5.0 |
+| 0.16.11 | 29.0.0 | Upgraded gitea to 29.0.0 |
 | | | |
