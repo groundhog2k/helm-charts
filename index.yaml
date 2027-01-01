@@ -36563,6 +36563,23 @@ entries:
     version: 0.1.0
   remark42:
   - apiVersion: v2
+    appVersion: v1.20.0
+    created: "2027-01-01T16:04:47.217601002Z"
+    dependencies:
+    - condition: redis.enabled
+      name: redis
+      repository: https://groundhog2k.github.io/helm-charts
+      version: 2.3.3
+    description: A Helm chart for Remark42 comment system
+    digest: 32eece91214ae23a4e51ca417f5800346466db41cd410dbe8ba0210c0997418b
+    maintainers:
+    - name: groundhog2k
+    name: remark42
+    type: application
+    urls:
+    - https://github.com/groundhog2k/helm-charts/releases/download/remark42-0.11.8/remark42-0.11.8.tgz
+    version: 0.11.8
+  - apiVersion: v2
     appVersion: v1.19.0
     created: "2026-12-10T17:31:28.970628347Z"
     dependencies:
@@ -40055,4 +40072,4 @@ entries:
     urls:
     - https://github.com/groundhog2k/helm-charts/releases/download/wordpress-0.1.0/wordpress-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-31T15:20:04.346418799Z"
+generated: "2027-01-01T16:04:47.22159099Z"
